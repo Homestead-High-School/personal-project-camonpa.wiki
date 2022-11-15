@@ -43,3 +43,16 @@ Switched from BoxLayout to BagLayout
 continued learning BagLayout
 
 ![Screen Shot 2022-11-10 at 12 41 01 PM](https://user-images.githubusercontent.com/112722712/201179594-40997780-4abf-49db-987e-8e923335ee5b.png)
+
+11/11-15/22
+working on JFrame project provided byhttps://tildesites.bowdoin.edu/~ltoma/teaching/cs210/spring11/syllabus.html
+![Screen Shot 2022-11-15 at 12 21 25 PM](https://user-images.githubusercontent.com/112722712/201996385-dd607026-7c54-406f-98de-1236d329dbcc.png)
+
+creating a JFrame to track user inputs and create drawings based on the inputs
+
+![Screen Shot 2022-11-15 at 12 24 20 PM](https://user-images.githubusercontent.com/112722712/201996928-f7e26637-82aa-426d-bc5f-30e04884a5f2.png)
+
+![Screen Shot 2022-11-15 at 12 25 11 PM](https://user-images.githubusercontent.com/112722712/201997117-8a74de41-c164-410a-909b-45dc9872ce0e.png)
+
+
+
