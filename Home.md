@@ -44,7 +44,7 @@ continued learning BagLayout
 
 ![Screen Shot 2022-11-10 at 12 41 01 PM](https://user-images.githubusercontent.com/112722712/201179594-40997780-4abf-49db-987e-8e923335ee5b.png)
 
-11/11-15/22
+11/11-11/22
 working on JFrame project provided byhttps://tildesites.bowdoin.edu/~ltoma/teaching/cs210/spring11/syllabus.html
 ![Screen Shot 2022-11-15 at 12 21 25 PM](https://user-images.githubusercontent.com/112722712/201996385-dd607026-7c54-406f-98de-1236d329dbcc.png)
 
