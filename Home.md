@@ -54,5 +54,8 @@ creating a JFrame to track user inputs and create drawings based on the inputs
 
 ![Screen Shot 2022-11-15 at 12 25 11 PM](https://user-images.githubusercontent.com/112722712/201997117-8a74de41-c164-410a-909b-45dc9872ce0e.png)
 
+![image](https://user-images.githubusercontent.com/112722712/203221895-22cdb8e6-ef9b-484a-a320-edfb68be44da.png)
+
+![image](https://user-images.githubusercontent.com/112722712/203221925-ad884268-3710-48a4-8912-976e150f445d.png)
 
 
